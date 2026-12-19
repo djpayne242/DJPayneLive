@@ -4,9 +4,7 @@ $minDate = wp_date('Y-m-d', time() + DAY_IN_SECONDS * (class_exists('DJP_Setting
 ?>
 <section class="hero">
 	<div class="hero-bg" aria-hidden="true">
-		<div class="hb on" style="background-image:url(<?php echo esc_url(djl_img('hero/hero-dj.jpg')); ?>)"></div>
-		<div class="hb" style="background-image:url(<?php echo esc_url(djl_img('hero/hero-sparks.jpg')); ?>)"></div>
-		<div class="hb" style="background-image:url(<?php echo esc_url(djl_img('hero/hero-crowd.jpg')); ?>)"></div>
+		<div class="hb on hb-payne" style="background-image:url(<?php echo esc_url(djl_img('hero/hero-dj-payne.jpg')); ?>)"></div>
 	</div>
 	<div class="wrap hero-in">
 		<div class="hero-copy">

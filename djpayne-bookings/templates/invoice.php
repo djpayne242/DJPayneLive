@@ -17,7 +17,7 @@ $justPaid = !empty($_GET['paid']);
 <meta name="robots" content="noindex,nofollow">
 <title><?php echo esc_html('Invoice ' . $b['number'] . ' · ' . $s['business_name']); ?></title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="<?php echo esc_url(DJP_URL . 'assets/invoice.css?v=' . DJP_VERSION); ?>">
 </head>
 <body class="djp-inv-body">

@@ -2,7 +2,7 @@
 :root{
  --bg:#0a0a0b;--bg2:#111113;--card:#151517;--card2:#1c1c1f;--ink:#f5f3ef;--mut:#a29f99;--line:rgba(255,255,255,.08);
  --red:#e31b23;--red2:#ff5a5f;--redglow:rgba(227,27,35,.35);
- --font-display:"Cormorant Garamond",Georgia,serif;--font:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;
+ --font-display:"Anton",Impact,"Arial Narrow Bold",sans-serif;--font:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;
  --wrap:1240px;--r:22px;--ease:cubic-bezier(.2,.7,.2,1);
 }
 *,*:before,*:after{box-sizing:border-box}
@@ -330,3 +330,32 @@ a.cb:hover{border-color:rgba(255,90,95,.45);transform:translateY(-2px)}
 @media (max-width:960px){.about-img{max-width:480px}}
 
 .about-img img{filter:none}
+
+/* ===== Bold hip-hop headline style (Anton) ===== */
+h1,h2,.hero h1,.page-hero h1,.pp-title,.cform h2,.tm b,.stats b,.about-badge b,.steps .n,.values .n,.ticker span,.nav-list a,
+.sec-hd h2,.intro h2,.split h2,.mixes h2,.contact-band h2,.ft-cta h2,.about-grid h2{font-weight:400;text-transform:uppercase;letter-spacing:.01em;font-style:normal}
+h1 em,h2 em{font-style:normal;font-weight:400;color:var(--red)}
+.hero h1{font-size:clamp(54px,8vw,124px);line-height:.92;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.hero h1 em{display:inline-block;background:var(--red);color:#fff;padding:0 .14em;transform:skew(-6deg);margin-top:.06em}
+.page-hero h1{font-size:clamp(46px,6.4vw,92px);line-height:.95}
+.sec-hd h2,.intro h2,.split h2,.mixes h2,.contact-band h2,.ft-cta h2,.about-grid h2{font-size:clamp(34px,4.4vw,60px);line-height:1}
+.stats b{font-size:clamp(40px,4vw,58px)}
+.steps .n,.values .n{font-size:48px}
+.tm b{font-size:26px;letter-spacing:.03em}
+.ticker span{font-size:26px;letter-spacing:.06em;color:#fff}
+.ticker span:nth-child(4n+1){color:var(--red2)}
+.cform h2{font-size:34px}
+@media (max-width:960px){.nav-list a{font-size:34px;letter-spacing:.02em}}
+@media (max-width:600px){.hero h1{font-size:clamp(46px,14vw,66px)}.page-hero h1,.page-hero.slim h1{font-size:44px}}
+/* hero: DJ Payne portrait */
+.hb-payne{background-position:70% center}
+.hero:after{background:linear-gradient(90deg,rgba(10,10,11,.85) 0%,rgba(10,10,11,.45) 45%,rgba(10,10,11,0) 70%),linear-gradient(180deg,rgba(10,10,11,.35) 0%,rgba(10,10,11,0) 30%,rgba(10,10,11,.55) 78%,var(--bg) 100%)}
+@media (max-width:960px){.hb-payne{background-position:78% center}}
+@media (max-width:600px){.hb-payne{background-position:80% 20%}.hero:after{background:linear-gradient(180deg,rgba(10,10,11,.25) 0%,rgba(10,10,11,.35) 35%,rgba(10,10,11,.85) 62%,var(--bg) 100%)}}
+@media (max-width:600px){
+ .hero{padding-top:46vh;padding-top:46svh}
+ .hero-bg{bottom:auto;height:64vh;height:64svh}
+ .hb-payne{background-position:78% top}
+ .hero:after{background:linear-gradient(180deg,rgba(10,10,11,.25) 0%,rgba(10,10,11,0) 22%,rgba(10,10,11,.55) 44%,var(--bg) 64%)}
+}
+@media (max-width:600px){.hero-bg{top:34px}}

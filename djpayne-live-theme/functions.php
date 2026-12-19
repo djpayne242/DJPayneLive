@@ -1,6 +1,6 @@
 <?php
 if (!defined('ABSPATH')) exit;
-define('DJL_VER', '1.0.0');
+define('DJL_VER', '1.1.0');
 
 /* ---------- options (Appearance → Customize → DJ Payne Live) ---------- */
 function djl_defaults() {
@@ -57,7 +57,7 @@ add_action('after_setup_theme', function () {
 });
 
 add_action('wp_enqueue_scripts', function () {
-	wp_enqueue_style('djl-fonts', 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap', [], null);
+	wp_enqueue_style('djl-fonts', 'https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap', [], null);
 	wp_enqueue_style('djl-main', get_template_directory_uri() . '/assets/css/main.css', [], DJL_VER);
 	wp_enqueue_script('djl-main', get_template_directory_uri() . '/assets/js/main.js', [], DJL_VER, true);
 	// The booking plugin's card styles are used on several pages.

@@ -15,11 +15,11 @@ body.djp-inv-body{margin:0;background:radial-gradient(1200px 500px at 50% -10%,#
 .inv:before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,#8f0f14,var(--gold),var(--gold2),var(--gold),#8f0f14)}
 .inv-head{display:flex;justify-content:space-between;gap:32px;padding-bottom:30px;border-bottom:1px solid var(--line)}
 .inv-logo{height:46px;width:auto;filter:none}
-.inv-word{font:700 30px "Cormorant Garamond",Georgia,serif}
+.inv-word{font:700 30px "Anton",Impact,"Arial Narrow Bold",sans-serif}
 .inv-biz{color:var(--mut);font-size:13px;margin-top:12px}
 .inv-meta{text-align:right;min-width:220px}
 .inv-kicker{letter-spacing:.32em;text-transform:uppercase;font-size:11px;color:var(--gold);font-weight:800}
-.inv-num{font:700 34px/1.1 "Cormorant Garamond",Georgia,serif;margin:4px 0 10px}
+.inv-num{font:700 34px/1.1 "Anton",Impact,"Arial Narrow Bold",sans-serif;margin:4px 0 10px}
 .inv-status{display:inline-block;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.02em}
 .st-unpaid{background:#fff1d6;color:#8a5a00}.st-deposit{background:#e3efff;color:#1d4f91}.st-paid{background:#dcf5e6;color:#1f6b40}.st-cancelled{background:#f1f1f1;color:#777}
 .inv-meta dl{display:grid;grid-template-columns:auto auto;justify-content:end;gap:2px 14px;margin:14px 0 0;font-size:13px}
@@ -45,7 +45,7 @@ body.djp-inv-body{margin:0;background:radial-gradient(1200px 500px at 50% -10%,#
 .inv-totals .due td:first-child{border-radius:12px 0 0 12px}.inv-totals .due td:last-child{border-radius:0 12px 12px 0;color:var(--gold2)}
 .inv-pay{margin-top:36px;padding:28px;border-radius:18px;background:linear-gradient(135deg,#17151a,#241214);color:#f3ecdf}
 .inv-pay-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.inv-pay h2{margin:0;font:600 28px "Cormorant Garamond",Georgia,serif}
+.inv-pay h2{margin:0;font:600 28px "Anton",Impact,"Arial Narrow Bold",sans-serif}
 .cards{display:flex;gap:6px;flex-wrap:wrap}.cards span{font-size:10.5px;font-weight:800;letter-spacing:.06em;background:#fff;color:#1a1a1a;padding:5px 8px;border-radius:6px}
 .inv-pay-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:20px}
 .pay-btn{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:18px 20px;border-radius:14px;border:1px solid rgba(255,90,95,.35);background:transparent;color:#f3ecdf;cursor:pointer;font-family:inherit;transition:.2s}
@@ -71,3 +71,5 @@ body.djp-inv-body{margin:0;background:radial-gradient(1200px 500px at 50% -10%,#
  .inv{box-shadow:none;border-radius:0;padding:0;max-width:none}
  .inv-totals .due td{background:#eee!important;color:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+.inv-num,.inv-pay h2,.inv-word{font-weight:400;text-transform:uppercase;letter-spacing:.02em}
+.inv-num{font-size:32px}
