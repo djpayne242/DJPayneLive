@@ -12,10 +12,11 @@ class DJP_Shortcodes {
 		add_shortcode('djp_booking', [__CLASS__, 'booking']);
 		add_shortcode('djp_packages', [__CLASS__, 'packages']);
 		add_shortcode('djp_services', [__CLASS__, 'services']);
-		add_action('wp_enqueue_scripts', [__CLASS__, 'assets']);
+		add_action('init', [__CLASS__, 'assets']); // register early: block themes render content before wp_enqueue_scripts
 	}
 
 	public static function assets() {
+		if (wp_script_is('djp-booking', 'registered')) return;
 		wp_register_style('djp-booking', DJP_URL . 'assets/booking.css', [], DJP_VERSION);
 		wp_register_script('djp-booking', DJP_URL . 'assets/booking.js', [], DJP_VERSION, true);
 	}
@@ -27,6 +28,7 @@ class DJP_Shortcodes {
 	}
 
 	public static function booking($atts = []) {
+		self::assets();
 		wp_enqueue_style('djp-booking');
 		wp_enqueue_script('djp-booking');
 		$data = [
