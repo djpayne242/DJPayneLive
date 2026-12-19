@@ -359,3 +359,5 @@ h1 em,h2 em{font-style:normal;font-weight:400;color:var(--red)}
  .hero:after{background:linear-gradient(180deg,rgba(10,10,11,.25) 0%,rgba(10,10,11,0) 22%,rgba(10,10,11,.55) 44%,var(--bg) 64%)}
 }
 @media (max-width:600px){.hero-bg{top:34px}}
+/* "PAINLESS." — red text, no box */
+.hero h1 em{display:inline;background:none;color:var(--red);padding:0;transform:none;margin:0}
