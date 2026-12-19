@@ -328,3 +328,5 @@ a.cb:hover{border-color:rgba(255,90,95,.45);transform:translateY(-2px)}
 }
 .hd-r{margin-left:auto}
 @media (max-width:960px){.about-img{max-width:480px}}
+
+.about-img img{filter:none}

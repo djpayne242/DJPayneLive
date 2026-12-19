@@ -2,7 +2,7 @@
 djl_page_hero('About <em>Dj Payne Live</em>', 'Our story', 'hero/confetti.jpg', 'Ready to handle any event, any time — with the most recognised DJ team in The Bahamas.'); ?>
 <section class="sec">
 	<div class="wrap about-grid">
-		<div class="about-img reveal"><img src="<?php echo esc_url(djl_img('team/dj-payne.jpg')); ?>" alt="DJ Payne" loading="lazy" width="520" height="634">
+		<div class="about-img reveal"><img src="<?php echo esc_url(djl_img('team/dj-payne-portrait.jpg')); ?>" alt="DJ Payne" loading="lazy" width="800" height="1000">
 			<div class="about-badge"><b>30</b><span>years of<br>undefeated success</span></div></div>
 		<div class="reveal">
 			<span class="eyebrow">Founded by <?php echo esc_html(djl('founder')); ?></span>
